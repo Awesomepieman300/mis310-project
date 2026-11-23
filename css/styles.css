@@ -111,18 +111,50 @@ main {
     font-weight: bold;
 }
 
-/* Keep page text off the screen edges now that body has no padding */
 h1, h2, body > p {
     padding: 0 1.5rem;
 }
 
-/* The embedded video never grows wider than the screen */
 iframe {
     display: block;
     max-width: 100%;
     margin: 0 auto 2rem;
 }
+/* .tips-toggle format of the interactive tips button similarly based off the logic off of the compentency check #7  */
+   .tips-toggle {
+    padding: 0.5rem 1rem;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    background-color: darkslategray;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
 
+.tips-toggle:hover {
+    background-color: #1f3535;
+}
+
+/* Hidden by default; script.js adds .is-open to show it */
+.form-tips {
+    display: none;
+    align-self: start;
+    margin: 0;
+    padding: 0.75rem 1rem 0.75rem 2rem;
+    text-align: left;
+    background-color: #eef3f3;
+    border-left: 4px solid darkslategray;
+    border-radius: 4px;
+}
+
+.form-tips.is-open {
+    display: block;
+}
+
+.form-tips li + li {
+    margin-top: 0.4rem;
+}
 /* Small screens (phones): stack the header, give nav links full-width
    tap targets, and let each exercise card use the whole row */
 @media (max-width: 600px) {
