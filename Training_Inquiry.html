@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Personal Training Inquiry | Iron Tip Fitness</title>
         <link rel="stylesheet" href="css/styles.css">
+        <script src="js/inquiry.js" defer></script>
     </head>
     <body>
         <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -94,7 +95,8 @@
                     <div class="form-field">
                         <label for="sessions">Sessions per week <span class="required-mark" aria-hidden="true">*</span></label>
                         <input type="number" id="sessions" name="sessions_per_week" min="1" max="7" value="3" required aria-describedby="sessions-hint">
-                        <p class="hint" id="sessions-hint">Choose a number from 1 to 7.</p>
+                        <p class="hint" id="sessions-hint">Please choose how many days a week you would like to train.</p>
+                        <p id="sessions-message" class="sessions-message" aria-live="polite"></p>
                     </div>
 
                     <div class="form-field">

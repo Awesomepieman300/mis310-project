@@ -155,6 +155,12 @@ iframe {
 .form-tips li + li {
     margin-top: 0.4rem;
 }
+
+.sessions-message {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: #2e7d32;
+}
 /* Small screens (phones): stack the header, give nav links full-width
    tap targets, and let each exercise card use the whole row */
 @media (max-width: 600px) {
