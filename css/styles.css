@@ -161,7 +161,7 @@ iframe {
     font-weight: bold;
     color: #2e7d32;
 }
-/* Small screens (phones): stack the header, give nav links full-width
+/* Small screens: stack the header, give nav links full-width
    tap targets, and let each exercise card use the whole row */
 @media (max-width: 600px) {
     .site-header {
@@ -195,5 +195,160 @@ iframe {
     iframe {
         height: auto;
         aspect-ratio: 16 / 9;
+    }
+}
+
+/* ---------- Homepage (index.html) ---------- */
+
+/* The shared main rule boxes and centers content; the homepage needs
+   full width so the hero banner can stretch edge to edge */
+   main.home-main {
+    margin: 0;
+    padding: 0 0 2rem;
+    max-width: none;
+    border: none;
+}
+
+/* Slide the skip link into view when a keyboard user tabs to it */
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+/* Hero: bench press photo behind a dark overlay so white text stays readable */
+.hero {
+    padding: 4rem 1.5rem;
+    text-align: center;
+    color: white;
+    background-image:
+        linear-gradient(rgba(47, 79, 79, 0.85), rgba(31, 53, 53, 0.9)),
+        url("../Images/Bench_Press.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* The shared h1 rule gives headings a light background; */
+.hero h1 {
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 2.5rem;
+    color: white;
+    background-color: transparent;
+}
+
+.hero-tagline {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+/* Flexbox: the two buttons sit side by side and wrap on small screens */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Links styled as buttons */
+.button {
+    display: inline-block;
+    padding: 0.75rem 1.75rem;
+    border: 2px solid white;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button-primary {
+    background-color: white;
+    color: darkslategray;
+}
+
+.button-primary:hover {
+    background-color: #e0e8e8;
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: white;
+}
+
+.button-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 2px;
+}
+
+/* Text sections below the hero:*/
+.home-section {
+    max-width: 800px;
+    margin: 2.5rem auto 0;
+    padding: 0 1.5rem;
+    line-height: 1.6;
+}
+
+.home-section h2 {
+    padding: 0;
+    margin-bottom: 0.5rem;
+}
+
+.home-section a {
+    color: darkblue;
+    font-weight: bold;
+}
+
+/* Mission statement: */
+.mission {
+    padding: 1.5rem 2rem;
+    background-color: white;
+    border-left: 6px solid darkslategray;
+    border-radius: 8px;
+}
+
+.mission h2 {
+    background-color: white;
+    margin-top: 0;
+}
+
+.mission p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.site-footer {
+    padding: 1rem 1.5rem;
+    text-align: center;
+    color: white;
+    background-color: darkslategray;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 2.5rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .home-section {
+        margin: 2rem 1rem 0;
+        padding: 0;
+    }
+
+    .mission {
+        padding: 1.25rem;
     }
 }
