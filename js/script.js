@@ -1,4 +1,4 @@
-const toggleButtons = document.querySelector(".exercise-list .tips-toggle");
+const toggleButtons = document.querySelectorAll(".exercise-list .tips-toggle");
 
 if (toggleButtons.length === 0) {
     console.error("script.js: could not find any form of tip buttons on this page");
